@@ -1,0 +1,29 @@
+.sun {
+  font-size: 60px;
+  animation: spin 8s linear infinite;
+}
+
+.cloud {
+  font-size: 60px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.rain {
+  font-size: 60px;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
